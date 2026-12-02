@@ -13,3 +13,7 @@ node_modules/
 .DS_Store
 .vscode/
 .idea/
+
+# Local research captures and internal handoff notes
+/recon/
+/deliverables.md
