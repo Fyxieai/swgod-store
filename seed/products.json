@@ -1,0 +1,708 @@
+[
+ {
+  "title": "\"SwGOD\" T",
+  "slug": "swgod-raglan-tee",
+  "price": "30.00",
+  "desc": "",
+  "images": [
+   "swgod-raglan-tee-1.webp",
+   "swgod-raglan-tee-2.webp",
+   "swgod-raglan-tee-3.webp",
+   "swgod-raglan-tee-4.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ5825301",
+    "attrs": {
+     "Size": "Small",
+     "Color": "Blk"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4384563",
+    "attrs": {
+     "Size": "Small",
+     "Color": "RED"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ5264324",
+    "attrs": {
+     "Size": "Medium",
+     "Color": "Blk"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2664333",
+    "attrs": {
+     "Size": "Medium",
+     "Color": "RED"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3487072",
+    "attrs": {
+     "Size": "Large",
+     "Color": "Blk"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ6236429",
+    "attrs": {
+     "Size": "Large",
+     "Color": "RED"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ1220924",
+    "attrs": {
+     "Size": "XL",
+     "Color": "Blk"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4928053",
+    "attrs": {
+     "Size": "XL",
+     "Color": "RED"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"GODSPEED\" T",
+  "slug": "godspeed",
+  "price": "30.00",
+  "desc": "",
+  "images": [
+   "godspeed-1.webp",
+   "godspeed-2.webp",
+   "godspeed-3.webp",
+   "godspeed-4.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ6799165",
+    "attrs": {
+     "Size": "S",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ0517510",
+    "attrs": {
+     "Size": "S",
+     "Color": "BLU"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ0046436",
+    "attrs": {
+     "Size": "M",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4160187",
+    "attrs": {
+     "Size": "M",
+     "Color": "BLU"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ6025199",
+    "attrs": {
+     "Size": "L",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2665751",
+    "attrs": {
+     "Size": "L",
+     "Color": "BLU"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3756833",
+    "attrs": {
+     "Size": "XL",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ5844274",
+    "attrs": {
+     "Size": "XL",
+     "Color": "BLU"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"HOLY TRINITY\" BOXY T",
+  "slug": "holy-trinity",
+  "price": "30.00",
+  "desc": "",
+  "images": [
+   "holy-trinity-1.webp",
+   "holy-trinity-2.webp",
+   "holy-trinity-3.webp",
+   "holy-trinity-4.webp",
+   "holy-trinity-5.webp",
+   "holy-trinity-6.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ7314950",
+    "attrs": {
+     "Size": "S",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ1309323",
+    "attrs": {
+     "Size": "S",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ5003257",
+    "attrs": {
+     "Size": "M",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2770194",
+    "attrs": {
+     "Size": "M",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ9034455",
+    "attrs": {
+     "Size": "L",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ7282645",
+    "attrs": {
+     "Size": "L",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3137575",
+    "attrs": {
+     "Size": "XLarge",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ8141448",
+    "attrs": {
+     "Size": "XLarge",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2513009",
+    "attrs": {
+     "Size": "XXLarge",
+     "Color": "WHTE"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4877180",
+    "attrs": {
+     "Size": "XXLarge",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"SHARPEND BY GOD\" T",
+  "slug": "sharpend-by-god",
+  "price": "30.00",
+  "desc": "",
+  "images": [
+   "sharpend-by-god-1.webp",
+   "sharpend-by-god-2.webp",
+   "sharpend-by-god-3.webp",
+   "sharpend-by-god-4.webp",
+   "sharpend-by-god-5.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ3423472",
+    "attrs": {
+     "Size": "S",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2028159",
+    "attrs": {
+     "Size": "S",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3322815",
+    "attrs": {
+     "Size": "M",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4255872",
+    "attrs": {
+     "Size": "M",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3573851",
+    "attrs": {
+     "Size": "L",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ6698857",
+    "attrs": {
+     "Size": "L",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ0211652",
+    "attrs": {
+     "Size": "XL",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4979352",
+    "attrs": {
+     "Size": "XL",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3899994",
+    "attrs": {
+     "Size": "2XL",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2267218",
+    "attrs": {
+     "Size": "2XL",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2629896",
+    "attrs": {
+     "Size": "3XL",
+     "Color": "APRICOT"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ0490841",
+    "attrs": {
+     "Size": "3XL",
+     "Color": "BLK"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"DOMINO EFFECT\" T",
+  "slug": "domino-effect-t",
+  "price": "30.00",
+  "desc": "",
+  "images": [
+   "domino-effect-t-1.webp",
+   "domino-effect-t-2.webp",
+   "domino-effect-t-3.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ8237200",
+    "attrs": {
+     "Size": "M",
+     "Color": "Y"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4649065",
+    "attrs": {
+     "Size": "L",
+     "Color": "Y"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ1711878",
+    "attrs": {
+     "Size": "XL",
+     "Color": "Y"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ1666425",
+    "attrs": {
+     "Size": "2X",
+     "Color": "Y"
+    },
+    "price": "30.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"SWGOD\" Heavyweight Wide Leg Panel Sweatpants",
+  "slug": "swgod-heavyweight-wide-leg-panel-sweatpants",
+  "price": "60.00",
+  "desc": "",
+  "images": [
+   "swgod-heavyweight-wide-leg-panel-sweatpants-1.webp",
+   "swgod-heavyweight-wide-leg-panel-sweatpants-2.webp",
+   "swgod-heavyweight-wide-leg-panel-sweatpants-3.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ2755598",
+    "attrs": {
+     "Size": "S",
+     "Color": "BLK"
+    },
+    "price": "60.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ2244763",
+    "attrs": {
+     "Size": "M",
+     "Color": "BLK"
+    },
+    "price": "60.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ1892237",
+    "attrs": {
+     "Size": "L",
+     "Color": "BLK"
+    },
+    "price": "60.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ0404238",
+    "attrs": {
+     "Size": "XL",
+     "Color": "BLK"
+    },
+    "price": "60.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ },
+ {
+  "title": "\"SWGOD\" Plaid Waistband Barrel Sweatpants",
+  "slug": "swgod-plaid-waistband-barrel-sweatpants",
+  "price": "50.00",
+  "desc": "",
+  "images": [
+   "swgod-plaid-waistband-barrel-sweatpants-1.webp",
+   "swgod-plaid-waistband-barrel-sweatpants-2.webp",
+   "swgod-plaid-waistband-barrel-sweatpants-3.webp"
+  ],
+  "variants": [
+   {
+    "sku": "SQ7558404",
+    "attrs": {
+     "Size": "S",
+     "Color": "BLK"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ8236722",
+    "attrs": {
+     "Size": "S",
+     "Color": "RED"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ9112210",
+    "attrs": {
+     "Size": "S",
+     "Color": "GRY"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ9632615",
+    "attrs": {
+     "Size": "M",
+     "Color": "BLK"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ6584533",
+    "attrs": {
+     "Size": "M",
+     "Color": "RED"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ8506999",
+    "attrs": {
+     "Size": "M",
+     "Color": "GRY"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ8065918",
+    "attrs": {
+     "Size": "L",
+     "Color": "BLK"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4481286",
+    "attrs": {
+     "Size": "L",
+     "Color": "RED"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ4123061",
+    "attrs": {
+     "Size": "L",
+     "Color": "GRY"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ8355477",
+    "attrs": {
+     "Size": "XL",
+     "Color": "BLK"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ9970960",
+    "attrs": {
+     "Size": "XL",
+     "Color": "RED"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   },
+   {
+    "sku": "SQ3567919",
+    "attrs": {
+     "Size": "XL",
+     "Color": "GRY"
+    },
+    "price": "50.00",
+    "qty": 0,
+    "unlimited": true
+   }
+  ],
+  "options": [
+   "Size",
+   "Color"
+  ]
+ }
+]

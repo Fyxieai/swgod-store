@@ -1,0 +1,5 @@
+/admin*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+/js/admin.js
+  Cache-Control: no-store

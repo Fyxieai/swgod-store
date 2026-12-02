@@ -1,0 +1,12 @@
+{
+  "name": "swgod-store",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "assets": { "directory": "./site", "binding": "ASSETS" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "swgod-store", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID" }
+  ],
+  "vars": { "ALLOWED_COUNTRIES": "US", "SHIPPING_CENTS": "0", "LOGIN_MAX_FAILS": "0" }
+}

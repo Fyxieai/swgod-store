@@ -1,0 +1,15 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Local tooling state and dependencies
+.wrangler/
+node_modules/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
